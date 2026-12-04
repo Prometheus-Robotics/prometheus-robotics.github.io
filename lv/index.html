@@ -371,6 +371,18 @@
             flex-shrink: 0;
         }
 
+        /* NVIDIA Inception: the social-proof badge, highlighted in NVIDIA green */
+        .hero-eu.hero-nvidia {
+            padding: 0.4rem 1rem 0.4rem 0.6rem;
+            border: 1.5px solid #76b900;
+            background: rgba(118, 185, 0, 0.16);
+            box-shadow: 0 0 22px rgba(118, 185, 0, 0.35);
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: #ffffff;
+        }
+        .hero-eu.hero-nvidia svg { width: 18px; height: 18px; border-radius: 0; color: #8fd400; }
+
         .hero-badges {
             display: flex;
             flex-wrap: wrap;
@@ -755,14 +767,63 @@
             margin-top: 0.8rem;
         }
 
-        .demo-row { display: flex; gap: 3rem; align-items: center; justify-content: center; max-width: 900px; margin: 0 auto; }
-        .linkedin-embed { flex: 0 0 300px; border-radius: 12px; overflow: hidden; background: #000; }
+        .demo-row { display: flex; gap: 3.5rem; align-items: center; justify-content: center; max-width: 1040px; margin: 0 auto; }
+        .linkedin-embed { flex: 0 1 420px; min-width: 300px; border-radius: 16px; overflow: hidden; background: #000; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6); }
         .linkedin-embed video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; }
         .demo-text { flex: 1; max-width: 460px; }
         .demo-text p { margin-bottom: 1rem; line-height: 1.6; opacity: .85; }
         .demo-text .demo-stat { font-size: 3rem; font-weight: 700; line-height: 1; opacity: 1; margin-bottom: .75rem; }
         .linkedin-link a { color: inherit; }
-        @media (max-width: 700px) { .demo-row { flex-direction: column; gap: 1.5rem; } .linkedin-embed { flex-basis: auto; width: 100%; max-width: 300px; } .demo-text { text-align: center; } }
+        @media (max-width: 700px) { .demo-row { flex-direction: column; gap: 1.5rem; } .linkedin-embed { flex-basis: auto; width: 100%; min-width: 0; max-width: 420px; } .demo-text { text-align: center; } }
+
+        /* One robot = three operators */
+        .swap {
+            text-align: center;
+            background: radial-gradient(ellipse at 50% 0%, rgba(59, 130, 246, 0.16) 0%, transparent 60%),
+                        linear-gradient(180deg, var(--color-bg) 0%, #0f0f0f 100%);
+        }
+        .swap-eyebrow {
+            display: inline-block;
+            color: var(--color-accent);
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+        .swap .section-title { font-size: 3.4rem; margin-bottom: 3rem; }
+        .swap-visual { display: flex; align-items: center; justify-content: center; gap: 2.5rem; margin-bottom: 3rem; }
+        .swap-side {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            padding: 1.75rem 2.25rem;
+            border: 1px solid var(--color-border);
+            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.02);
+            color: var(--color-text-secondary);
+        }
+        .swap-side.robot {
+            border-color: rgba(59, 130, 246, 0.55);
+            background: rgba(59, 130, 246, 0.08);
+            box-shadow: 0 0 60px rgba(59, 130, 246, 0.18);
+            color: var(--color-accent);
+        }
+        .swap-num { font-family: var(--font-display); font-size: 5.5rem; font-weight: 800; line-height: 1; color: #ffffff; }
+        .swap-side.robot .swap-num { color: var(--color-accent); }
+        .swap-icons { display: flex; gap: 0.35rem; }
+        .swap-icons svg { width: 56px; height: 56px; }
+        .swap-eq { font-family: var(--font-display); font-size: 4rem; font-weight: 300; line-height: 1; color: var(--color-text-secondary); }
+        .swap-text { max-width: 720px; margin: 0 auto; color: var(--color-text-secondary); font-size: 1.15rem; line-height: 1.7; }
+        @media (max-width: 768px) {
+            .swap .section-title { font-size: 2rem; margin-bottom: 2rem; }
+            .swap-visual { flex-direction: column; gap: 0.75rem; margin-bottom: 2rem; }
+            .swap-side { padding: 1.25rem 1.75rem; }
+            .swap-num { font-size: 4rem; }
+            .swap-icons svg { width: 44px; height: 44px; }
+            .swap-eq { font-size: 2.5rem; }
+            .swap-text { font-size: 1rem; }
+        }
 
         .uc-case { display: grid; grid-template-columns: 1fr 2fr; gap: 2.5rem; align-items: center; margin-top: 3rem; }
         .uc-text h3 { font-size: 1.4rem; margin-bottom: 1rem; }
@@ -1495,7 +1556,10 @@
                         <svg viewBox="0 0 810 540" aria-hidden="true"><rect width="810" height="540" fill="#003399"/><g fill="#FFCC00"><circle cx="405" cy="105" r="15"/><circle cx="505" cy="140" r="15"/><circle cx="560" cy="220" r="15"/><circle cx="560" cy="320" r="15"/><circle cx="505" cy="400" r="15"/><circle cx="405" cy="435" r="15"/><circle cx="305" cy="400" r="15"/><circle cx="250" cy="320" r="15"/><circle cx="250" cy="220" r="15"/><circle cx="305" cy="140" r="15"/><circle cx="405" cy="175" r="15"/><circle cx="405" cy="365" r="15"/></g></svg>
                         Designed &amp; made in the EU
                     </span>
-                    <span class="hero-eu">NVIDIA Inception</span>
+                    <span class="hero-eu hero-nvidia">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        NVIDIA Inception
+                    </span>
                     <span class="hero-eu">Tier-1 autobūves piegādātāju uzticība</span>
                     </div>
                     <span class="hero-eyebrow">Ražotājiem &amp; automatizācijas piegādātājiem</span>
@@ -1536,17 +1600,17 @@
         <!-- Robot Video (LinkedIn post) -->
         <section class="research-ready" id="after-hero">
             <div class="research-ready-container">
-                <h2 class="section-title">See It in Action</h2>
-                <p class="section-subtitle">Ten attempts, uncut, in real time.</p>
+                <h2 class="section-title">Skatiet to darbībā</h2>
+                <p class="section-subtitle">Desmit mēģinājumi, bez montāžas, reāllaikā.</p>
                 <div class="demo-row">
                     <div class="linkedin-embed">
-                        <video src="/robot-10-of-10.mp4" poster="/robot-10-of-10-poster.jpg" controls muted playsinline preload="none"></video>
+                        <video id="demo-video" src="/robot-10-of-10.mp4" poster="/robot-10-of-10-poster.jpg" controls muted loop playsinline preload="none"></video>
                     </div>
                     <div class="demo-text">
                         <p class="demo-stat">10 / 10</p>
-                        <p>Successful placements in a row — fully autonomous, uncut, real time.</p>
-                        <p>From roughly 1 success in 10 to 10 in 10 in five weeks, with a π0.5 VLA policy trained on about 200 teleoperated demonstrations.</p>
-                        <p class="linkedin-link"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7505651366485393408/" target="_blank" rel="noopener">Read the full post on LinkedIn →</a></p>
+                        <p>Veiksmīgas novietošanas pēc kārtas — pilnīgi autonomi, bez montāžas, reāllaikā.</p>
+                        <p>No aptuveni 1 veiksmīga mēģinājuma no 10 līdz 10 no 10 piecās nedēļās, ar π0.5 VLA politiku, kas apmācīta ar aptuveni 200 teleoperētām demonstrācijām.</p>
+                        <p class="linkedin-link"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7505651366485393408/" target="_blank" rel="noopener">Lasiet pilnu ierakstu LinkedIn →</a></p>
                     </div>
                 </div>
             </div>
@@ -1573,18 +1637,39 @@
             </div>
         </section>
 
+        <!-- One robot = three operators -->
+        <section class="research-ready swap">
+            <div class="research-ready-container">
+                <span class="swap-eyebrow">Trīs maiņas, trīs operatori</span>
+                <h2 class="section-title">Viens robots aizstāj trīs operatorus</h2>
+                <div class="swap-visual" aria-hidden="true">
+                    <div class="swap-side robot">
+                        <span class="swap-num">1</span>
+                        <div class="swap-icons">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="11" rx="2.5"/><path d="M12 8V4.5"/><circle cx="12" cy="3.5" r="1"/><circle cx="9.25" cy="13" r="1.1"/><circle cx="14.75" cy="13" r="1.1"/><path d="M9.5 16.25h5M2.5 12.5v3M21.5 12.5v3"/></svg>
+                        </div>
+                    </div>
+                    <span class="swap-eq">=</span>
+                    <div class="swap-side people">
+                        <span class="swap-num">3</span>
+                        <div class="swap-icons">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z"/></svg>
+                        </div>
+                    </div>
+                </div>
+                <p class="swap-text">Viena stacija, kas strādā trīs maiņās, nozīmē trīs operatorus — €70–200k gadā darbaspēka izmaksās atkarībā no valsts. Un tieši šīs lomas ir visgrūtāk aizpildīt un noturēt.</p>
+            </div>
+        </section>
+
         <!-- Problem -->
         <section class="research-ready">
             <div class="research-ready-container">
                 <h2 class="section-title">Līnijas pozīcijas, kuras nevarat nokomplektēt</h2>
                 <p class="section-subtitle">Eiropas ražotāji nespēj nokomplektēt atkārtotās līnijas pozīcijas — un esošās alternatīvas nav piemērotas elastīgiem uzdevumiem.</p>
 
-                <div class="research-grid problem-grid">
-                    <div class="research-card">
-                        <span class="research-icon">👥</span>
-                        <h3>Trīs maiņas, trīs operatori</h3>
-                        <p>Viena stacija, kas strādā trīs maiņās, nozīmē trīs operatorus — €70–200k gadā darbaspēka izmaksās atkarībā no valsts. Un tieši šīs lomas ir visgrūtāk aizpildīt un noturēt.</p>
-                    </div>
+                <div class="research-grid problem-grid traction-grid">
                     <div class="research-card">
                         <span class="research-icon">🔩</span>
                         <h3>Fiksētā automatizācija nav elastīga</h3>
@@ -2129,6 +2214,28 @@
             };
             window.addEventListener('scroll', onScroll, { passive: true });
             onScroll();
+        })();
+
+        // Demo video: autoplay (muted) while it is on screen, pause when it scrolls away.
+        // Nothing is downloaded until the video is first visible (preload="none").
+        (function () {
+            const v = document.getElementById('demo-video');
+            if (!v || !('IntersectionObserver' in window)) return;
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            let userPaused = false;
+            let autoPausing = false;
+            v.addEventListener('pause', () => {
+                if (autoPausing) { autoPausing = false; } else if (!v.ended) { userPaused = true; }
+            });
+            v.addEventListener('play', () => { userPaused = false; });
+            new IntersectionObserver(([entry]) => {
+                if (entry.isIntersecting) {
+                    if (!userPaused && v.paused) v.play().catch(() => {});
+                } else if (!v.paused) {
+                    autoPausing = true;
+                    v.pause();
+                }
+            }, { threshold: 0.5 }).observe(v);
         })();
     </script>
     <div class="uc-lightbox" id="uc-lightbox"><img alt=""></div>

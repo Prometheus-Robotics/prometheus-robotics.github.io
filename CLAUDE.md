@@ -20,8 +20,10 @@ Honesty rules for copy: autonomy is described as *trained per task during the pi
 ## Two master pages
 
 - `index.html` — **industrial homepage** (served at `/`). Sections: hero (badges: EU ·
-  NVIDIA Inception · Tier-1 traction; CTA: Book a Call only — /research/ reachable via nav) → Traction →
-  Problem → The Manipulation Station → How It Works (demonstrate/train/run/compound) →
+  NVIDIA Inception (green highlighted `.hero-nvidia`) · Tier-1 traction; CTA: Book a Call only —
+  /research/ reachable via nav) → "See It in Action" 10/10 video (`#demo-video`, autoplays muted
+  while on screen via IntersectionObserver) → Traction → "One Robot Replaces Three Operators"
+  (`.swap`) → Problem → The Manipulation Station → How It Works (demonstrate/train/run/compound) →
   Why Manufacturers → specs (no legs/wheels, has "Deployment Options" row) → industrial
   FAQ → Book-a-Call CTA. Separate `#contacts-page` div toggled by `showPage()`.
 - `research/index.html` — **research page** (served at `/research/`). Holds the old
