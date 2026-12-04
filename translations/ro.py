@@ -207,6 +207,8 @@ T = {
     "Sort parts and products by type, orientation, or inspection result — guided by vision, not fixtures.": "Sortați piese și produse după tip, orientare sau rezultatul inspecției — ghidat de viziune, nu de dispozitive fixe.",
     "Trained by Demonstration, Not Programmed": "Antrenat prin demonstrație, nu programat",
     "Autonomous operation is trained per task during the pilot — through a data pipeline, not months of custom programming.": "Operarea autonomă este antrenată pentru fiecare sarcină în timpul proiectului-pilot — printr-un pipeline de date, nu prin luni de programare personalizată.",
+    "Prefer to program it? You can.": "Preferați să îl programați? Se poate.",
+    "The robot also comes with a full SDK and a REST API — your engineers can program tasks the classical way or combine both approaches.": "Robotul vine și cu un SDK complet și un API REST — inginerii dumneavoastră pot programa sarcinile în mod clasic sau pot combina ambele abordări.",
     "1 · Demonstrate": "1 · Demonstrare",
     "An operator teleoperates the robot through the task via VR — no robotics expertise required on your side.": "Un operator teleoperează robotul prin sarcină folosind VR — fără a fi nevoie de expertiză în robotică din partea dumneavoastră.",
     "2 · Train": "2 · Antrenare",

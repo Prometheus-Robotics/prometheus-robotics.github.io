@@ -208,6 +208,8 @@ T = {
     "Sort parts and products by type, orientation, or inspection result — guided by vision, not fixtures.": "Sorter deler og produkter etter type, orientering eller inspeksjonsresultat — styrt av syn, ikke fiksturer.",
     "Trained by Demonstration, Not Programmed": "Trent gjennom demonstrasjon, ikke programmert",
     "Autonomous operation is trained per task during the pilot — through a data pipeline, not months of custom programming.": "Autonom drift trenes per oppgave under piloten — gjennom en data-pipeline, ikke måneder med spesialtilpasset programmering.",
+    "Prefer to program it? You can.": "Vil dere heller programmere den? Det går også.",
+    "The robot also comes with a full SDK and a REST API — your engineers can program tasks the classical way or combine both approaches.": "Roboten leveres også med et komplett SDK og et REST API — ingeniørene deres kan programmere oppgaver på klassisk vis eller kombinere begge tilnærmingene.",
     "1 · Demonstrate": "1 · Demonstrer",
     "An operator teleoperates the robot through the task via VR — no robotics expertise required on your side.": "En operatør teleopererer roboten gjennom oppgaven via VR — ingen robotikkekspertise kreves på deres side.",
     "2 · Train": "2 · Tren",

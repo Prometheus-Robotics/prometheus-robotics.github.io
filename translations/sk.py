@@ -208,6 +208,8 @@ T = {
     "Sort parts and products by type, orientation, or inspection result — guided by vision, not fixtures.": "Trieďte diely a produkty podľa typu, orientácie alebo výsledku inšpekcie — vedené víziou, nie prípravkami.",
     "Trained by Demonstration, Not Programmed": "Trénovaný demonštráciou, nie programovaním",
     "Autonomous operation is trained per task during the pilot — through a data pipeline, not months of custom programming.": "Autonómna prevádzka sa trénuje pre každú úlohu počas pilotného projektu — cez dátovú pipeline, nie mesiacmi zákazkového programovania.",
+    "Prefer to program it? You can.": "Chcete ho radšej programovať? Môžete.",
+    "The robot also comes with a full SDK and a REST API — your engineers can program tasks the classical way or combine both approaches.": "Robot sa dodáva aj s kompletným SDK a REST API — vaši inžinieri môžu úlohy programovať klasickým spôsobom alebo oba prístupy kombinovať.",
     "1 · Demonstrate": "1 · Demonštrujte",
     "An operator teleoperates the robot through the task via VR — no robotics expertise required on your side.": "Operátor prevedie robota úlohou teleoperáciou cez VR — na vašej strane nie je potrebná žiadna robotická expertíza.",
     "2 · Train": "2 · Trénujte",

@@ -208,6 +208,8 @@ T = {
     "Sort parts and products by type, orientation, or inspection result — guided by vision, not fixtures.": "Šķirojiet detaļas un produktus pēc tipa, orientācijas vai pārbaudes rezultāta — vadoties pēc redzes, nevis stiprinājumiem.",
     "Trained by Demonstration, Not Programmed": "Apmācīts ar demonstrācijām, nevis programmēts",
     "Autonomous operation is trained per task during the pilot — through a data pipeline, not months of custom programming.": "Autonomā darbība tiek apmācīta katram uzdevumam pilotprojekta laikā — ar datu cauruļvadu, nevis mēnešiem ilgu pielāgotu programmēšanu.",
+    "Prefer to program it? You can.": "Vēlaties programmēt? Var arī tā.",
+    "The robot also comes with a full SDK and a REST API — your engineers can program tasks the classical way or combine both approaches.": "Robots tiek piegādāts arī ar pilnu SDK un REST API — jūsu inženieri var programmēt uzdevumus klasiskā veidā vai apvienot abas pieejas.",
     "1 · Demonstrate": "1 · Demonstrēšana",
     "An operator teleoperates the robot through the task via VR — no robotics expertise required on your side.": "Operators teleoperē robotu cauri uzdevumam, izmantojot VR — no jūsu puses nav nepieciešama robotikas ekspertīze.",
     "2 · Train": "2 · Apmācība",

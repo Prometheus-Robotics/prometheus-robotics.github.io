@@ -207,6 +207,8 @@ T = {
     "Sort parts and products by type, orientation, or inspection result — guided by vision, not fixtures.": "Clasifique piezas y productos por tipo, orientación o resultado de inspección — guiado por visión, no por utillajes.",
     "Trained by Demonstration, Not Programmed": "Entrenado por demostración, no programado",
     "Autonomous operation is trained per task during the pilot — through a data pipeline, not months of custom programming.": "La operación autónoma se entrena por tarea durante el piloto — mediante un pipeline de datos, no meses de programación a medida.",
+    "Prefer to program it? You can.": "¿Prefiere programarlo? También es posible.",
+    "The robot also comes with a full SDK and a REST API — your engineers can program tasks the classical way or combine both approaches.": "El robot incluye además un SDK completo y una API REST: sus ingenieros pueden programar las tareas de forma clásica o combinar ambos enfoques.",
     "1 · Demonstrate": "1 · Demostrar",
     "An operator teleoperates the robot through the task via VR — no robotics expertise required on your side.": "Un operario teleopera el robot a lo largo de la tarea mediante VR — sin necesidad de experiencia en robótica por su parte.",
     "2 · Train": "2 · Entrenar",

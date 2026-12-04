@@ -208,6 +208,8 @@ T = {
     "Sort parts and products by type, orientation, or inspection result — guided by vision, not fixtures.": "Lajittele osat ja tuotteet tyypin, asennon tai tarkastustuloksen mukaan — konenäön ohjaamana, ilman kiinnittimiä.",
     "Trained by Demonstration, Not Programmed": "Opetetaan demonstraatioilla, ei ohjelmoimalla",
     "Autonomous operation is trained per task during the pilot — through a data pipeline, not months of custom programming.": "Autonominen toiminta opetetaan tehtäväkohtaisesti pilotin aikana — dataputken kautta, ei kuukausien räätälöidyllä ohjelmoinnilla.",
+    "Prefer to program it? You can.": "Haluatteko mieluummin ohjelmoida? Sekin onnistuu.",
+    "The robot also comes with a full SDK and a REST API — your engineers can program tasks the classical way or combine both approaches.": "Robotin mukana toimitetaan myös täysi SDK ja REST API — insinöörinne voivat ohjelmoida tehtävät perinteiseen tapaan tai yhdistää molemmat lähestymistavat.",
     "1 · Demonstrate": "1 · Demonstroi",
     "An operator teleoperates the robot through the task via VR — no robotics expertise required on your side.": "Operaattori teleoperoi robottia tehtävän läpi VR:n avulla — teiltä ei vaadita robotiikkaosaamista.",
     "2 · Train": "2 · Opeta",
