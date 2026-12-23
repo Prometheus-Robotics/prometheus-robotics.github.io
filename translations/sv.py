@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Rälsmodul",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Motoriserad linjäraxel — under utveckling. Roboten kommer att förflytta sig längs en räls och betjäna flera stationer på linjen.",
     "160cm on tripod (172cm with future legs module)": "160cm på stativ (172cm med framtida benmodul)",
-    "US headquarters": 'Huvudkontor i USA',
     "EU operations &amp; R&amp;D": 'Verksamhet och FoU i EU',
     "Contacts": "Kontakter",
     "For Research Labs &amp; Technical Universities": "För forskningslaboratorier &amp; tekniska universitet",

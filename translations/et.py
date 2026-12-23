@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Siinimoodul",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Motoriseeritud lineaartelg — arendusjärgus. Robot hakkab liikuma mööda siini, et teenindada liini mitut jaama.",
     "160cm on tripod (172cm with future legs module)": "160 cm statiivil (172 cm tulevase jalgade mooduliga)",
-    "US headquarters": 'USA peakorter',
     "EU operations &amp; R&amp;D": 'Tegevus ja arendus ELis',
     "Contacts": "Kontaktid",
     "For Research Labs &amp; Technical Universities": "Uurimislaboritele &amp; tehnikaülikoolidele",

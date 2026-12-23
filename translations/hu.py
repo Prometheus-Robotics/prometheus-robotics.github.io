@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Sínmodul",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Motoros lineáris tengely — fejlesztés alatt. A robot sínen mozogva több állomást fog kiszolgálni a soron.",
     "160cm on tripod (172cm with future legs module)": "160 cm állványon (172 cm a jövőbeli láb modullal)",
-    "US headquarters": 'Amerikai székhely',
     "EU operations &amp; R&amp;D": 'EU-s működés és K+F',
     "Contacts": "Kapcsolat",
     "For Research Labs &amp; Technical Universities": "Kutatólaboroknak &amp; műszaki egyetemeknek",

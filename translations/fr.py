@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Module rail",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Axe linéaire motorisé — en développement. Le robot se déplacera le long d'un rail pour desservir plusieurs postes de la ligne.",
     "160cm on tripod (172cm with future legs module)": "160 cm sur trépied (172 cm avec le futur module jambes)",
-    "US headquarters": 'Siège aux États-Unis',
     "EU operations &amp; R&amp;D": "Opérations et R&amp;D dans l'UE",
     "Contacts": "Contact",
     "For Research Labs &amp; Technical Universities": "Pour les laboratoires de recherche &amp; universités techniques",

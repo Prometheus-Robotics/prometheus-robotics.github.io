@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Kiskomoduuli",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Moottoroitu lineaariakseli — kehitteillä. Robotti liikkuu kiskoa pitkin ja palvelee useita linjan asemia.",
     "160cm on tripod (172cm with future legs module)": "160 cm kolmijalalla (172 cm tulevalla jalkamoduulilla)",
-    "US headquarters": 'Pääkonttori Yhdysvalloissa',
     "EU operations &amp; R&amp;D": 'Toiminnot ja tuotekehitys EU:ssa',
     "Contacts": "Yhteystiedot",
     "For Research Labs &amp; Technical Universities": "Tutkimuslaboratorioille &amp; teknillisille yliopistoille",

@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Tirnični modul",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Motorizirana linearna os — v razvoju. Robot se bo premikal po tirnici in stregel več postajam na liniji.",
     "160cm on tripod (172cm with future legs module)": "160 cm na stativu (172 cm s prihodnjim modulom nog)",
-    "US headquarters": 'Sedež v ZDA',
     "EU operations &amp; R&amp;D": 'Poslovanje in razvoj v EU',
     "Contacts": "Kontakti",
     "For Research Labs &amp; Technical Universities": "Za raziskovalne laboratorije &amp; tehnične univerze",

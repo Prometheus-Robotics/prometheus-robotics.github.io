@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Bėgio modulis",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Motorizuota linijinė ašis — kuriama. Robotas judės bėgiu ir aptarnaus kelias linijos stotis.",
     "160cm on tripod (172cm with future legs module)": "160 cm ant trikojo (172 cm su būsimu kojų moduliu)",
-    "US headquarters": 'Būstinė JAV',
     "EU operations &amp; R&amp;D": 'Veikla ir MTEP ES',
     "Contacts": "Kontaktai",
     "For Research Labs &amp; Technical Universities": "Tyrimų laboratorijoms &amp; technikos universitetams",

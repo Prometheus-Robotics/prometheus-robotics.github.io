@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Sliedes modulis",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Motorizēta lineārā ass — izstrādes stadijā. Robots pārvietosies pa sliedi un apkalpos vairākas līnijas stacijas.",
     "160cm on tripod (172cm with future legs module)": "160cm uz statīva (172cm ar nākotnes kāju moduli)",
-    "US headquarters": 'Galvenā mītne ASV',
     "EU operations &amp; R&amp;D": 'Darbība un izstrāde ES',
     "Contacts": "Kontakti",
     "For Research Labs &amp; Technical Universities": "Pētniecības laboratorijām &amp; tehniskajām universitātēm",

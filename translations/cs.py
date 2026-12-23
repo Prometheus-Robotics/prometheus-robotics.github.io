@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Kolejnicový modul",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Motorizovaná lineární osa — ve vývoji. Robot se bude pohybovat po kolejnici a obsluhovat několik stanic na lince.",
     "160cm on tripod (172cm with future legs module)": "160 cm na stativu (172 cm s budoucím modulem nohou)",
-    "US headquarters": 'Ústředí v USA',
     "EU operations &amp; R&amp;D": 'Provoz a vývoj v EU',
     "Contacts": "Kontakty",
     "For Research Labs &amp; Technical Universities": "Pro výzkumné laboratoře &amp; technické univerzity",

@@ -18,7 +18,6 @@ T = {
     "Rail Module": "Релсов модул",
     "Motorized linear axis — in development. The robot will travel along a rail to serve multiple stations on the line.": "Моторизирана линейна ос — в разработка. Роботът ще се движи по релса, за да обслужва няколко станции на линията.",
     "160cm on tripod (172cm with future legs module)": "160cm на статив (172cm с бъдещия модул крака)",
-    "US headquarters": 'Централа в САЩ',
     "EU operations &amp; R&amp;D": 'Операции и R&amp;D в ЕС',
     "Contacts": "Контакти",
     "For Research Labs &amp; Technical Universities": "За изследователски лаборатории &amp; технически университети",
